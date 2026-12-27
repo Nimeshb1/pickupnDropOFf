@@ -7,6 +7,9 @@ import Services from './component/Service';
 import Navbar from './component/Navbar';
 import Pricing from './component/Pricing';
 import Footer from './component/footer';
+import './footer.css';
+import './Pricing.css'
+import'./Thankyou.css'
 
 
 function App() {

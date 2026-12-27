@@ -2,44 +2,7 @@ import React from "react";
 
 
 const Footer = () => {
-    const services = [
-  {
    
-    icon: "bi-airplane",
-    title: "Airport transfers",
-    description: "Door-to-door for T1, T2 and T3. Flight tracking included."
-  },
-  {
-    icon: "bi-suitcase-lg-fill",
-    title: "Cruise terminal transfers",
-    description: "Rides to Circular Quay's Overseas Passenger Terminal and White Bay."
-  },
-  {
-    icon: "bi-briefcase",
-    title: "Corporate & business",
-    description: "Executive rides with monthly invoicing and itemised receipts."
-  },
-  {
-    icon: "bi-truck",
-    title: "Group & minibus",
-    description: "Transfers for up to 11 passengers. Luggage trailers available."
-  },
-  {
-    icon: "bi-moon-stars",
-    title: "Early morning & late night",
-    description: "Pick-ups for early departures and late arrivals, 24/7."
-  },
-  {
-    icon: "bi-building",
-    title: "Hotel transfers",
-    description: "Direct rides to Sydney CBD and airport-precinct hotels."
-  },
-  {
-    icon: "bi-geo-alt",
-    title: "Point-to-point transfers",
-    description: "From one Sydney address to another, with a fixed fare."
-  }
-];
   return (
     <>  
     

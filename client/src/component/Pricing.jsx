@@ -71,38 +71,7 @@ const includedFeatures = [
   },
 ];
 
-const faqs = [
-  {
-    question: "Are the fares fixed?",
-    answer:
-      "The prices shown are fixed example fares for the listed Sydney Airport routes. Your final fare should be confirmed before you complete your booking.",
-  },
-  {
-    question: "How can I pay?",
-    answer:
-      "Payment options can be confirmed when you make your booking. Your booking confirmation should show the accepted payment methods.",
-  },
-  {
-    question: "What happens if my flight is delayed?",
-    answer:
-      "Provide your flight details when booking so pickup arrangements can be coordinated if your flight time changes.",
-  },
-  {
-    question: "Do you charge extra for early morning or late-night pickups?",
-    answer:
-      "Check the fare shown for your trip before confirming. Any applicable additional charges should be disclosed before booking.",
-  },
-  {
-    question: "Can I change or cancel my booking?",
-    answer:
-      "Contact the booking team as soon as possible if you need to change or cancel a booking. Cancellation terms should be confirmed at the time of booking.",
-  },
-  {
-    question: "My destination is not listed. Can I still get a transfer?",
-    answer:
-      "Yes, you can request a custom quote for destinations that are not listed in the route table.",
-  },
-];
+
 
   return (
     <main className="pricing-page">
