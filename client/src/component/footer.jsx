@@ -9,7 +9,7 @@ const Footer = () => {
 
 
       {/* FOOTER */}
-      <div style={{marginTop:"50px"}}>
+      <div>
          <footer className="services-footer">
         <div className="footer-content">
 

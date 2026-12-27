@@ -112,8 +112,8 @@ const includedFeatures = [
                   <span>Vehicle fares</span>
                 </div>
                 <div>
-                  <strong>4 Options</strong>
-                  <span>Vehicle types</span>
+                  <strong>Available</strong>
+                  <span>NSW-Wide Pickup & Drop-Off</span>
                 </div>
                 <div>
                   <strong>24/7</strong>

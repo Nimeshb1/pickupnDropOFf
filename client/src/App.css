@@ -9,6 +9,10 @@ body {
   background: #f4f6f9;
   color: #101d32;
 }
+.bg-body-dark {
+    background: #15243b !important;
+
+}
 
 .website {
   min-height: 100vh;
@@ -301,8 +305,16 @@ body {
   color: #647187;
   font-size: 11px;
 }
+.offcanvas-header{
+ background: #15243b !important;
+  color: white !important;
+}
+.navbody{
+  background: #15243b !important;
+  color: white !important;
+}
 .animations{
-  animation: tilt-shaking 5s ease-in-out infinite;
+  animation: tilt-shaking 4s ease-in-out infinite;
 }
 @keyframes tilt-shaking {
   /* Start shaking */
@@ -328,9 +340,7 @@ body {
 /* MOBILE */
 
 @media (max-width: 767px) {
-   .navMobile{
-  height: 55px;
-}
+
 
   .navbar .container {
     flex-wrap: wrap;
@@ -397,10 +407,3 @@ body {
 }
 
 
- 
-@media (max-width: 460px) {
-  .navMobile{
-  height: 70px;
-
-}
-}
