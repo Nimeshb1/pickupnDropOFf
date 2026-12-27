@@ -97,7 +97,7 @@ const includedFeatures = [
               </p>
 
               <div className="d-flex flex-wrap gap-3 mt-4">
-                <Link to="/quote" className="btn pricing-primary-btn">
+                <Link to="/" className="btn pricing-primary-btn">
                   Get a Free Quote <i className="bi bi-arrow-right"></i>
                 </Link>
 

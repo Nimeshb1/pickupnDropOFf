@@ -18,8 +18,8 @@ const Footer = () => {
 
             <p>
               Auburn NSW 2194&nbsp; · &nbsp;
-              ABN 000 000 0000&nbsp; · &nbsp;
-              BSP-0000
+              ABN 20 412 460 684&nbsp; · &nbsp;
+              {/* BSP-0000 */}
             </p>
           </div>
 

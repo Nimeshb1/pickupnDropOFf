@@ -44,8 +44,8 @@
 
 .pricing-primary-btn {
   background: #e9b957;
-  color: #17243a;
-  border: 1px solid #e9b957;
+  color: #8f9297 !important;
+  border: 1px solid #e9b957 !important;
   padding: 14px 24px;
   font-weight: 700;
   border-radius: 7px;
@@ -53,20 +53,20 @@
 
 .pricing-primary-btn:hover {
   background: #d6a43e;
-  color: #17243a;
+  color: #e9ecf0 !important;
   border-color: #d6a43e;
 }
 
 .pricing-outline-btn {
-  color: white;
-  border: 1px solid #a9b5c6;
+  color: #8f9297 !important;
+  border: 1px solid #e9b957 !important;
   padding: 14px 24px;
   border-radius: 7px;
 }
 
 .pricing-outline-btn:hover {
   background: white;
-  color: #17243a;
+  color: #e9ecf0 !important;
 }
 
 .pricing-stats {
