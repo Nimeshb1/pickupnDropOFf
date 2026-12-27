@@ -22,7 +22,7 @@ setForm({...form, [name]:value , 'adminemail':"anishdani11@gmail.com"})
 }
  
 const handelOnclick = () =>{
-   setShow(false)
+   setShow(true)
 }
  
   const sendEmail = async(e) =>{
