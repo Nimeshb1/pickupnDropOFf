@@ -1,0 +1,534 @@
+
+.pricing-page {
+  color: #202938;
+  background: #fff;
+}
+
+.pricing-page a {
+  text-decoration: none;
+}
+
+/* HERO */
+.pricing-hero {
+  background: linear-gradient(120deg, #101d32, #1c3555);
+  color: white;
+  padding: 95px 0 85px;
+}
+
+.pricing-eyebrow,
+.section-heading span,
+.pricing-cta span {
+  color: #e9b957;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.pricing-hero h1 {
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.pricing-hero h1 span {
+  color: #e9b957;
+}
+
+.pricing-hero-text {
+  max-width: 570px;
+  color: #d0d8e4;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.pricing-primary-btn {
+  background: #e9b957;
+  color: #17243a;
+  border: 1px solid #e9b957;
+  padding: 14px 24px;
+  font-weight: 700;
+  border-radius: 7px;
+}
+
+.pricing-primary-btn:hover {
+  background: #d6a43e;
+  color: #17243a;
+  border-color: #d6a43e;
+}
+
+.pricing-outline-btn {
+  color: white;
+  border: 1px solid #a9b5c6;
+  padding: 14px 24px;
+  border-radius: 7px;
+}
+
+.pricing-outline-btn:hover {
+  background: white;
+  color: #17243a;
+}
+
+.pricing-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  margin-top: 45px;
+}
+
+.pricing-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pricing-stats strong {
+  font-size: 22px;
+  color: #e9b957;
+}
+
+.pricing-stats span {
+  color: #c6d0de;
+  font-size: 13px;
+}
+
+.hero-price-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  padding: 35px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-price-card > i {
+  font-size: 55px;
+  color: #e9b957;
+}
+
+.hero-price-card span,
+.hero-price-card small {
+  color: #d0d8e4;
+}
+
+.hero-price-card strong {
+  color: #e9b957;
+  font-size: 60px;
+  font-weight: 800;
+}
+
+/* GENERAL SECTIONS */
+.pricing-section {
+  padding: 85px 0;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  color: #17243a;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #778195;
+  font-size: 16px;
+}
+
+.section-heading span {
+  color: #bd8d32;
+}
+
+/* HOW IT WORKS */
+.pricing-step {
+  height: 100%;
+  padding: 30px;
+  border: 1px solid #e9edf2;
+  border-radius: 12px;
+  background: white;
+  position: relative;
+  transition: 0.25s;
+}
+
+.pricing-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(20, 35, 55, 0.08);
+}
+
+.step-number {
+  position: absolute;
+  right: 22px;
+  top: 15px;
+  font-size: 35px;
+  color: #edf0f4;
+  font-weight: 800;
+}
+
+.step-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #fff5df;
+  color: #bd8d32;
+  font-size: 25px;
+  margin-bottom: 22px;
+}
+
+.pricing-step h4 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.pricing-step p {
+  color: #778195;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* VEHICLES */
+.vehicle-section {
+  background: #f7f8fa;
+}
+
+.vehicle-price-card {
+  background: white;
+  border: 1px solid #e6e9ef;
+  border-radius: 13px;
+  padding: 28px 22px;
+  height: 100%;
+  position: relative;
+  transition: 0.25s;
+  overflow: hidden;
+}
+
+.vehicle-price-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(20, 35, 55, 0.1);
+}
+
+.popular-label {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #e9b957;
+  color: #17243a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 8px 12px;
+  border-bottom-left-radius: 9px;
+}
+
+.vehicle-icon {
+  width: 60px;
+  height: 60px;
+  background: #f0f3f8;
+  color: #1c3555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.vehicle-price-card h3 {
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.vehicle-description {
+  color: #8490a0;
+  font-size: 13px;
+  min-height: 42px;
+}
+
+.passenger-count {
+  color: #566276;
+  font-size: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.vehicle-price {
+  display: flex;
+  flex-direction: column;
+  margin: 18px 0;
+}
+
+.vehicle-price small {
+  color: #8490a0;
+}
+
+.vehicle-price strong {
+  color: #17243a;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.vehicle-features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  min-height: 120px;
+}
+
+.vehicle-features li {
+  font-size: 13px;
+  color: #667184;
+  margin-bottom: 12px;
+}
+
+.vehicle-features i {
+  color: #2b9c72;
+  margin-right: 8px;
+}
+
+.vehicle-quote-btn {
+  display: block;
+  text-align: center;
+  background: #172b47;
+  color: white;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.vehicle-quote-btn:hover {
+  background: #e9b957;
+  color: #17243a;
+}
+
+/* ROUTE TABLE */
+.route-section {
+  background: white;
+}
+
+.route-table-wrapper {
+  border: 1px solid #e7eaf0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(20, 35, 55, 0.05);
+}
+
+.route-table {
+  margin-bottom: 0;
+  min-width: 760px;
+}
+
+.route-table thead th {
+  background: #172b47;
+  color: white;
+  padding: 18px 16px;
+  font-size: 13px;
+  white-space: nowrap;
+  border: none;
+}
+
+.route-table tbody td {
+  padding: 16px;
+  color: #566276;
+  border-color: #edf0f4;
+  font-size: 14px;
+}
+
+.route-table tbody tr:hover {
+  background: #fffaf0;
+}
+
+.route-table .destination-name {
+  color: #17243a;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.destination-name i {
+  color: #c3943c;
+  margin-right: 9px;
+}
+
+.route-table-footer {
+  background: #f8f9fb;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #758093;
+}
+
+.route-table-footer i {
+  margin-right: 5px;
+}
+
+.route-table-footer a {
+  color: #9a7027;
+  font-weight: 700;
+}
+
+/* INCLUDED FEATURES */
+.included-card {
+  height: 100%;
+  display: flex;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid #e9edf2;
+  border-radius: 12px;
+  transition: 0.25s;
+}
+
+.included-card:hover {
+  border-color: #e9b957;
+  box-shadow: 0 10px 25px rgba(20, 35, 55, 0.06);
+}
+
+.included-icon {
+  min-width: 48px;
+  height: 48px;
+  background: #fff5df;
+  color: #bd8d32;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.included-card h4 {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 3px 0 9px;
+}
+
+.included-card p {
+  font-size: 13px;
+  color: #778195;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FAQ */
+.faq-section {
+  background: #f7f8fa;
+}
+
+.faq-list {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid #e7eaf0;
+  border-radius: 9px;
+  margin-bottom: 13px;
+  padding: 0 22px;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  font-weight: 700;
+  color: #17243a;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary i {
+  color: #bd8d32;
+  transition: 0.2s;
+}
+
+.faq-item[open] summary i {
+  transform: rotate(45deg);
+}
+
+.faq-item p {
+  color: #778195;
+  font-size: 14px;
+  line-height: 1.8;
+  padding: 0 0 20px;
+  margin: 0;
+}
+
+/* BOTTOM CTA */
+.pricing-cta {
+  background: #172b47;
+  color: white;
+  padding: 75px 20px;
+}
+
+.pricing-cta h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.pricing-cta p {
+  color: #c4cedc;
+  margin-bottom: 28px;
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .pricing-hero {
+    padding: 65px 0;
+  }
+
+  .pricing-hero h1 {
+    font-size: 43px;
+  }
+
+  .pricing-hero-text {
+    font-size: 16px;
+  }
+
+  .pricing-stats {
+    gap: 25px;
+  }
+
+  .pricing-stats strong {
+    font-size: 18px;
+  }
+
+  .pricing-section {
+    padding: 60px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 32px;
+  }
+
+  .vehicle-price-card {
+    padding: 25px;
+  }
+
+  .route-table-footer {
+    padding: 16px;
+  }
+
+  .included-card {
+    padding: 20px;
+  }
+}

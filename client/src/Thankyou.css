@@ -1,0 +1,143 @@
+
+.success-page {
+  min-height: 80vh;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 15px;
+}
+
+.success-card {
+  background: white;
+  width: 100%;
+  max-width: 550px;
+  padding: 50px 40px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.07);
+}
+
+.success-icon {
+  width: 85px;
+  height: 85px;
+  background: #e6f8ef;
+  color: #20a464;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  margin: 0 auto 25px;
+  animation: successPop 0.5s ease;
+}
+
+@keyframes successPop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.success-label {
+  color: #20a464;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.success-card h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: #172b47;
+  margin: 15px 0 10px;
+}
+
+.success-card h3 {
+  font-size: 19px;
+  color: #28384e;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.success-card p {
+  color: #788496;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.success-info {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  background: #f5f8fc;
+  padding: 16px;
+  border-radius: 9px;
+  margin: 25px 0;
+  color: #59677b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.success-info i {
+  font-size: 24px;
+  color: #bd8d32;
+}
+
+.success-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #172b47;
+  color: white;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.success-button:hover {
+  background: #e9b957;
+  color: #172b47;
+}
+
+.success-button i {
+  margin-right: 8px;
+}
+
+.success-home {
+  margin-top: 17px;
+  background: none;
+  border: none;
+  color: #68768a;
+  font-weight: 600;
+}
+
+.success-home:hover {
+  color: #bd8d32;
+}
+
+.success-footer {
+  border-top: 1px solid #edf0f4;
+  margin-top: 30px;
+  padding-top: 20px;
+  color: #9aa4b2;
+  font-size: 13px;
+}
+
+@media (max-width: 576px) {
+  .success-card {
+    padding: 35px 22px;
+  }
+
+  .success-card h1 {
+    font-size: 32px;
+  }
+}
